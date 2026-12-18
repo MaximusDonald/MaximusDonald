@@ -9,7 +9,7 @@ Je construis des systèmes d'IA pensés pour le contexte local : reconnaissance 
 
 | Projet | Ce qu'il fait | Technologies |
 |---|---|---|
-| Fongbe Studio | Voix fongbé → texte tonal → français, entièrement sur processeur : deux modèles de transcription fusionnés (0,07626 au défi Zindi Fongbe ASR) et un duo NLLB-600M + M2M100-418M combiné par MBR. 28,07 BLEU sur 2 500 phrases de test, déployé sur AWS *(dépôt privé)* | PyTorch, ONNX / CTranslate2 INT8, FastAPI, AWS |
+| [Fongbe Studio](https://fongbe.iaventuriers.site/) | Voix fongbé → texte tonal → français, entièrement sur processeur : deux modèles de transcription fusionnés (0,07626 au défi Zindi Fongbe ASR) et un duo NLLB-600M + M2M100-418M combiné par MBR. 28,07 BLEU sur 2 500 phrases de test, déployé sur AWS · [code](https://github.com/MaximusDonald/hackathon-nlp) | PyTorch, ONNX / CTranslate2 INT8, FastAPI, AWS |
 | [ECO-Compliance Engine](https://github.com/MaximusDonald/ece) | Confronte les documents d'une entreprise aux textes OHADA, UEMOA, CEDEAO et au droit béninois, puis rend un rapport sourcé à l'article près | FastAPI, Celery, pgvector, Next.js |
 | [DataPrep AI Copilot](https://github.com/MaximusDonald/dataprep-frontend) | Diagnostique un CSV et génère le code Pandas qui corrige chaque problème détecté | FastAPI, Pandas, Gemini, React |
 | [Bras robotique joueur d'échecs](https://github.com/IFRI-AI-Classes/Robotic-Arm) | Vision de l'échiquier par homographie, choix du coup avec Stockfish, envoi au bras par UART *(module vision et moteur)* | OpenCV, YOLO, python-chess |
